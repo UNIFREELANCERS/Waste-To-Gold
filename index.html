@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waste to Gold - Environmental Transformation</title>
+  <style>
+    :root {
+      --primary-green: #2e7d32;
+      --light-green: #a5d6a7;
+      --earth-brown: #5d4037;
+      --light-bg: #f0f4f1;
+      --dark-text: #212121;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--light-bg);
+      color: var(--dark-text);
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: var(--primary-green);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 1.2rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 3rem 2rem;
+    }
+
+    .hero {
+      background: url('file:///C:/Users/unifr/Downloads/g1.jpg') center/cover no-repeat;
+      color: white;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin: 0.5rem 0;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+    }
+
+    .hero button {
+      margin-top: 1rem;
+      padding: 0.8rem 1.5rem;
+      background-color: var(--light-green);
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: var(--primary-green);
+    }
+
+    .content-grid {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .card {
+      background-color: white;
+      padding: 1.5rem;
+      border-left: 5px solid var(--primary-green);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .contact-form button {
+      background-color: var(--primary-green);
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: var(--earth-brown);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    @media screen and (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav a {
+        display: block;
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Waste to Gold</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#involved">Get Involved</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Transforming Slums through Environmental Action</h2>
+    <p>From waste to wonder – join our mission in Kibera</p>
+    <button onclick="document.getElementById('involved').scrollIntoView()">Get Involved</button>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="content-grid">
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>To restore dignity and health to slum communities through clean-up, waste reuse, and urban greening.</p>
+      </div>
+      <div class="card">
+        <h3>Where We Work</h3>
+        <p>Based in Kibera, Nairobi, our initiatives impact some of the most underserved communities in Kenya.</p>
+      </div>
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>A clean, green, and empowered slum environment across Kenya and beyond.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2 class="section-title">Our Projects</h2>
+    <div class="content-grid">
+      <div class="card">
+        <h3>Slum Cleanups</h3>
+        <p>Monthly cleanups targeting open sewage, clogged alleys, and plastic-filled areas in Kibera.</p>
+      </div>
+      <div class="card">
+        <h3>Plastic Reuse</h3>
+        <p>We collect and reuse plastic waste to create crafts and sustainable products with local artisans.</p>
+      </div>
+      <div class="card">
+        <h3>Tree Planting</h3>
+        <p>Thousands of trees planted around schools, homes, and walkways to green urban slums.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Get Involved -->
+  <section id="involved">
+    <h2 class="section-title">Get Involved</h2>
+    <div class="content-grid">
+      <div class="card">
+        <h3>Volunteer</h3>
+        <p>Join our field teams on clean-up days or help in workshops and outreach events.</p>
+      </div>
+      <div class="card">
+        <h3>Donate</h3>
+        <p>Your donations help buy tools, gloves, trees, and support logistics for our campaigns.</p>
+      </div>
+      <div class="card">
+        <h3>Partner</h3>
+        <p>We welcome collaborations with schools, NGOs, and corporate sponsors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2 class="section-title">Gallery</h2>
+    <div class="content-grid gallery">
+      <img src="https://images.unsplash.com/photo-1581091215367-9b6c7f0d732f" alt="Clean-up activity" />
+      <img src="https://images.unsplash.com/photo-1591054332836-7f782b67fa5a" alt="Tree planting" />
+      <img src="https://images.unsplash.com/photo-1556767576-cfba7b915d72" alt="Plastic reuse" />
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message..."></textarea>
+      <button>Send Message</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Waste to Gold | Kibera, Nairobi, Kenya | All rights reserved.
+  </footer>
+</body>
+</html>
